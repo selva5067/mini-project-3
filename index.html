@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Resume - Selva Praveen C</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Theme Toggle -->
+  <button id="theme-toggle">Switch Theme</button>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>Selva Praveen C</h1>
+    <p>Full Stack Developer | Java & Python Enthusiast</p>
+  </header>
+
+  <!-- Personal Info -->
+  <section class="personal-info">
+    <h2>Personal Information</h2>
+    <p>Email: cpraveen2115@gmail.com</p>
+    <p>Phone: 6381366289</p>
+    <p>Location: Coimbatore, India</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Full Stack Development</li>
+      <li>Java Programming</li>
+      <li>Python Programming</li>
+      <li>Responsive Web Design</li>
+    </ul>
+  </section>
+
+  <!-- Experience -->
+  <section class="experience">
+    <h2>Experience</h2>
+    <p>No professional experience yet — currently building projects and learning through engineering studies.</p>
+  </section>
+
+  <!-- Education -->
+  <section class="education">
+    <h2>Education</h2>
+    <p>Currently pursuing Engineering (Present)</p>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="portfolio">
+    <h2>Portfolio</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="images/project1.jpg" alt="Project 1">
+        <h3>Full Stack Web App</h3>
+      </div>
+      <div class="project-card">
+        <img src="images/project2.jpg" alt="Project 2">
+        <h3>Java & Python Mini Projects</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Selva Praveen C | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript for Theme Toggle -->
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-theme');
+    });
+  </script>
+</body>
+</html>
